@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T02:16:53.796373Z",
+  "project": "Crumb & Rye Bakery",
+  "packages": [
+    {
+      "id": "task-002-crumb-and-rye",
+      "path": "tasks/task-002-crumb-and-rye",
+      "revision": 1,
+      "score": 100,
+      "evidence": "17/17",
+      "seal": "93fd308e460e8702ecddb3996e872194acd878cd1e5d8476d3f690e6fb7b6087"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 17,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "aec13f61e491bde92ce81ee02c7b6a361d587822bab21c22702bb40c26c8fa51"
+}
