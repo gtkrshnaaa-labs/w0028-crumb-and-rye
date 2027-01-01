@@ -15,7 +15,7 @@
       "On cold nights it sleeps in the pantry, and we wake it on the counter before the first mix."
     ],
     "related": "country-boule",
-    "image": "assets/images/items/country-boule.png"
+    "image": "assets/images/items/country-boule.jpg"
   },
   {
     "slug": "scoring-a-boule",
@@ -30,7 +30,7 @@
       "Do not saw back and forth. A single cut gives the ear room to lift and keeps the crumb even."
     ],
     "related": "fig-walnut-loaf",
-    "image": "assets/images/items/fig-walnut-loaf.png"
+    "image": "assets/images/items/fig-walnut-loaf.jpg"
   },
   {
     "slug": "three-days-for-a-croissant",
@@ -45,7 +45,7 @@
       "We shape the rolls on the second evening and proof them slowly in the cold room until the morning bake."
     ],
     "related": "butter-croissant",
-    "image": "assets/images/items/butter-croissant.png"
+    "image": "assets/images/items/butter-croissant.jpg"
   },
   {
     "slug": "what-to-do-with-day-old-bread",
@@ -60,7 +60,7 @@
       "Tear the last piece into a bowl, pour over warm milk and honey, and leave it ten minutes for a soft evening pudding."
     ],
     "related": "seeded-rye",
-    "image": "assets/images/items/seeded-rye.png"
+    "image": "assets/images/items/seeded-rye.jpg"
   }
 ];
 })(window.CrumbRyeApp = window.CrumbRyeApp || {});

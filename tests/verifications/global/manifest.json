@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T02:16:53.796373Z",
-  "project": "Crumb & Rye Bakery",
-  "packages": [
+  "project": "w0028-crumb-and-rye",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:22:29.834Z",
+  "screenshots": [
     {
-      "id": "task-002-crumb-and-rye",
-      "path": "tasks/task-002-crumb-and-rye",
-      "revision": 1,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "93fd308e460e8702ecddb3996e872194acd878cd1e5d8476d3f690e6fb7b6087"
+      "id": "01",
+      "file": "screenshots/w0028-crumb-and-rye/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 177369,
+      "sha256": "241b60fc80d8bed04df1818be906281c86b63fbb6d88a4ec89d47933f449fdf5"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0028-crumb-and-rye/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 606999,
+      "sha256": "2cfe700c09e68fe9146f41814d93277412a80c21049e5e6aa8af40f31d76bf2e"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0028-crumb-and-rye/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/bakes.html)",
+      "bytes": 601147,
+      "sha256": "b0d825354438c75c6a50c6b6d9ff5aeec74adf42d7b8109fb574c51068adc1fa"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0028-crumb-and-rye/05-detail-desktop.jpg",
+      "label": "Item Detail (Country Boule)",
+      "bytes": 393210,
+      "sha256": "cba74b1e351254d93106d1284ac0d252994996551097d1708fab60d21c489b2c"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0028-crumb-and-rye/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 326524,
+      "sha256": "c94fed58862d84352d068245770564e687ca878c1496f9adc846215f45fd08cd"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0028-crumb-and-rye/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/feeding-the-five-year-starter.html)",
+      "bytes": 312980,
+      "sha256": "c7d16ec2c9b3673fb0e5506333e027f59a17b779ea51ddb4a1b0ae49c1391dd5"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0028-crumb-and-rye/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 82805,
+      "sha256": "001a7850fecf348d08fdc01945ef32c64b0ab9ca68a768378b409dc4a66433ec"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0028-crumb-and-rye/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 434582,
+      "sha256": "e971b6976594c4ef8a5d6243c147c7a38a78ab0e04b804330c2bee781877834d"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 10,
-    "tests_total": 10,
-    "accessibility_violations": 0
-  },
-  "seal": "aec13f61e491bde92ce81ee02c7b6a361d587822bab21c22702bb40c26c8fa51"
+  "browserErrors": []
 }

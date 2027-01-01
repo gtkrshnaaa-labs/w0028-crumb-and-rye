@@ -19,8 +19,8 @@
       "900 g round",
       "Toast by day three"
     ],
-    "tint": "#f2e2c2",
-    "image": "assets/images/items/country-boule.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/country-boule.jpg",
     "facts": [
       [
         "Flour",
@@ -77,8 +77,8 @@
       "800 g tin",
       "Up to five days"
     ],
-    "tint": "#ead9b9",
-    "image": "assets/images/items/seeded-rye.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/seeded-rye.jpg",
     "facts": [
       [
         "Flour",
@@ -135,8 +135,8 @@
       "90 g pastry",
       "Same morning"
     ],
-    "tint": "#f5e6c8",
-    "image": "assets/images/items/butter-croissant.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/butter-croissant.jpg",
     "facts": [
       [
         "Flour",
@@ -193,8 +193,8 @@
       "750 g oval",
       "Toast by day three"
     ],
-    "tint": "#f0dfc4",
-    "image": "assets/images/items/fig-walnut-loaf.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/fig-walnut-loaf.jpg",
     "facts": [
       [
         "Flour",
@@ -251,8 +251,8 @@
       "110 g bun",
       "Best warm"
     ],
-    "tint": "#f3e3c6",
-    "image": "assets/images/items/cardamom-bun.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/cardamom-bun.jpg",
     "facts": [
       [
         "Flour",
@@ -309,8 +309,8 @@
       "260 g slab",
       "Same day"
     ],
-    "tint": "#f1dfb9",
-    "image": "assets/images/items/sun-dried-tomato-focaccia.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/sun-dried-tomato-focaccia.jpg",
     "facts": [
       [
         "Flour",
@@ -367,8 +367,8 @@
       "500 g tin",
       "Toast by day three"
     ],
-    "tint": "#f4e3c3",
-    "image": "assets/images/items/brioche-loaf.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/brioche-loaf.jpg",
     "facts": [
       [
         "Flour",
@@ -425,8 +425,8 @@
       "140 g pack",
       "Two weeks"
     ],
-    "tint": "#ecd8b5",
-    "image": "assets/images/items/rye-crispbread.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/rye-crispbread.jpg",
     "facts": [
       [
         "Flour",
